@@ -1,0 +1,15 @@
+# Credentials & certificates (NEVER commit)
+firmware/secret.h
+*.pem
+*.key
+*.crt
+*credenciales*
+.env
+.env.local
+.env.*.local
+
+# Node & build outputs
+node_modules/
+dashboard/build/
+.DS_Store
+Thumbs.db
